@@ -1792,6 +1792,7 @@ en:
       title: Download
     task_list:
       accept_task: Accept task
+      copy_task: Copy task
       done: Done
       done_q: Done?
       mark_done: Mark task as done

@@ -1783,6 +1783,7 @@ de:
       title: Herunterladen
     task_list:
       accept_task: Aufgabe übernehmen
+      copy_task: Aufgabe kopieren
       done: Erledigt
       done_q: Erledigt?
       mark_done: Aufgabe als erledigt markieren

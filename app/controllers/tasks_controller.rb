@@ -17,6 +17,12 @@ class TasksController < ApplicationController
 
   def new
     @task = Task.new(current_user_id: current_user.id)
+    return if params[:copy_from_task_id].blank?
+
+    # Prefill the form with the data of an existing task. Nothing is saved here;
+    # due date, done state, assigned users and periodic group are not copied.
+    original = Task.find(params[:copy_from_task_id])
+    @task.attributes = original.attributes.slice('name', 'description', 'duration', 'required_users', 'workgroup_id')
   end
 
   def edit

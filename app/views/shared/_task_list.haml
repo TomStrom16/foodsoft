@@ -29,3 +29,5 @@
               %i.icon-ok= t '.done_q'
           - else
             %i.icon-ok= t '.done'
+          - if local_assigns[:copy]
+            = link_to t('.copy_task'), new_task_path(copy_from_task_id: task), class: 'btn btn-default btn-sm'
